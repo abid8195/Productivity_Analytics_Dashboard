@@ -2,7 +2,7 @@
 
 A full-stack productivity analytics dashboard built with **React**, **Vite**, **Tailwind CSS**, **Recharts**, and **Express.js** with **SQLite**. Track your productivity sessions, categorize your time, and visualise trends through interactive charts — all with a polished dark SaaS aesthetic and multi-user support.
 
-![Dashboard Screenshot](screenshots/dashboard.png)
+
 
 ---
 
@@ -196,21 +196,7 @@ The schema is simple — two tables (`users`, `entries`) with a foreign key rela
 
 ---
 
-## 📸 Screenshots
 
-<!-- Place your screenshots in the screenshots/ folder and uncomment below -->
-
-<!--
-| Dashboard | Entries | Analytics |
-|-----------|---------|-----------|
-| ![Dashboard](screenshots/dashboard.png) | ![Entries](screenshots/entries.png) | ![Analytics](screenshots/analytics.png) |
-
-| Login | Sign Up |
-|-------|---------|
-| ![Login](screenshots/login.png) | ![Sign Up](screenshots/signup.png) |
--->
-
----
 
 ## 📄 License
 
@@ -218,4 +204,3 @@ MIT — feel free to use this project for your portfolio, learning, or as a star
 
 ---
 
-Built with ❤️ for a frontend engineering portfolio.
