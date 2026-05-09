@@ -194,6 +194,8 @@ The schema is simple — two tables (`users`, `entries`) with a foreign key rela
 - **Optimistic UI updates** — entries appear immediately in the UI, then sync with the server
 - **Context API** — simple state management with `useContext` (AuthContext + AppContext)
 - **No external icon library** — inline SVGs keep the bundle small
+<img width="1617" height="877" alt="image" src="https://github.com/user-attachments/assets/c3c4dde1-89f7-43cd-979f-cfec10611e09" />
+
 
 ---
 
