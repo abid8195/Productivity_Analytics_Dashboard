@@ -2,6 +2,7 @@
 
 A full-stack productivity analytics dashboard built with **React**, **Vite**, **Tailwind CSS**, **Recharts**, and **Express.js** with **SQLite**. Track your productivity sessions, categorize your time, and visualise trends through interactive charts — all with a polished dark SaaS aesthetic and multi-user support.
 
+<img width="1880" height="730" alt="image" src="https://github.com/user-attachments/assets/02fd1664-51ce-4c9e-a3c7-9135521f3ece" />
 
 
 ---
